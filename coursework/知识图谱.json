@@ -1,0 +1,559 @@
+{
+  "topic": "1917—1933年瑞典日用设计改革",
+  "sources": {
+    "S1": "维克多·马格林：《世界设计史2》，第26章，江苏凤凰美术出版社，2020年，第314—320页（本地章节PDF）",
+    "S2": "Nationalmuseum, Designmagasinet, https://www.nationalmuseum.se/en/webtour/designmagasinet",
+    "S3": "ArkDes, The Stockholm Exhibition 1930, https://arkdes.se/en/the-collection/themes/collection-exhibition-2024-2025/the-stockholm-exhibition-1930/",
+    "S4": "Nationalmuseum, “Grocerie cupboard Praktika”, collection item NMK 353/2016, https://collection.nationalmuseum.se/en/collection/item/210483/"
+  },
+  "nodes": [
+    {
+      "id": "Eva椅",
+      "kind": "产品与空间"
+    },
+    {
+      "id": "Praktika餐具",
+      "kind": "产品与空间"
+    },
+    {
+      "id": "《接受》宣言",
+      "kind": "展览与文本"
+    },
+    {
+      "id": "《更美好的日用品》",
+      "kind": "展览与文本"
+    },
+    {
+      "id": "《每个人的美丽》",
+      "kind": "展览与文本"
+    },
+    {
+      "id": "传统主义者",
+      "kind": "人物与群体"
+    },
+    {
+      "id": "低成本室内空间",
+      "kind": "产品与空间"
+    },
+    {
+      "id": "公众",
+      "kind": "受众与结果"
+    },
+    {
+      "id": "功能主义与标准化",
+      "kind": "概念与风格"
+    },
+    {
+      "id": "功能主义者",
+      "kind": "人物与群体"
+    },
+    {
+      "id": "卡尔·玛姆斯登",
+      "kind": "人物与群体"
+    },
+    {
+      "id": "古斯塔夫斯贝里",
+      "kind": "机构"
+    },
+    {
+      "id": "威廉·科格",
+      "kind": "人物与群体"
+    },
+    {
+      "id": "家具与日用器物",
+      "kind": "产品与空间"
+    },
+    {
+      "id": "家居用品",
+      "kind": "产品与空间"
+    },
+    {
+      "id": "家庭展览",
+      "kind": "展览与文本"
+    },
+    {
+      "id": "小公寓样板间",
+      "kind": "产品与空间"
+    },
+    {
+      "id": "小空间储物",
+      "kind": "概念与风格"
+    },
+    {
+      "id": "展出商品",
+      "kind": "产品与空间"
+    },
+    {
+      "id": "工人阶级",
+      "kind": "受众与结果"
+    },
+    {
+      "id": "批量生产与大众共享",
+      "kind": "概念与风格"
+    },
+    {
+      "id": "斯德哥尔摩展览",
+      "kind": "展览与文本"
+    },
+    {
+      "id": "新古典主义",
+      "kind": "概念与风格"
+    },
+    {
+      "id": "既有家具制造体系",
+      "kind": "概念与风格"
+    },
+    {
+      "id": "市场吸引力不及Eva椅",
+      "kind": "受众与结果"
+    },
+    {
+      "id": "样板间",
+      "kind": "产品与空间"
+    },
+    {
+      "id": "格雷格尔·波尔森",
+      "kind": "人物与群体"
+    },
+    {
+      "id": "瑞典合作联盟",
+      "kind": "机构"
+    },
+    {
+      "id": "瑞典手工艺与设计协会",
+      "kind": "机构"
+    },
+    {
+      "id": "瑞典馆",
+      "kind": "展览与文本"
+    },
+    {
+      "id": "艾伦·凯",
+      "kind": "人物与群体"
+    },
+    {
+      "id": "蓝色百合 Liljeblå",
+      "kind": "产品与空间"
+    },
+    {
+      "id": "赛纳椅",
+      "kind": "产品与空间"
+    },
+    {
+      "id": "进步知识分子",
+      "kind": "受众与结果"
+    },
+    {
+      "id": "阿斯普朗德",
+      "kind": "人物与群体"
+    },
+    {
+      "id": "1934标准展览",
+      "kind": "展览与文本"
+    },
+    {
+      "id": "反响冷淡",
+      "kind": "受众与结果"
+    },
+    {
+      "id": "Praktika储物柜",
+      "kind": "产品与空间"
+    }
+  ],
+  "edges": [
+    {
+      "id": "E01",
+      "year": "1899",
+      "source": "艾伦·凯",
+      "relation": "提出社会美学",
+      "target": "《每个人的美丽》",
+      "source_id": "S1",
+      "locator": "印刷第314页；教材核验摘页.pdf",
+      "evidence": "教材转述艾伦·凯把美学、道德与社会改变联系起来",
+      "quote": "道德和美学是密切相关的"
+    },
+    {
+      "id": "E02",
+      "year": "1916",
+      "source": "格雷格尔·波尔森",
+      "relation": "加入",
+      "target": "瑞典手工艺与设计协会",
+      "source_id": "S1",
+      "locator": "印刷第314页；教材核验摘页.pdf",
+      "evidence": "教材记载波尔森自1916年加入协会",
+      "quote": "从1916年加入瑞典手工艺与设计协会"
+    },
+    {
+      "id": "E03",
+      "year": "1917",
+      "source": "瑞典手工艺与设计协会",
+      "relation": "组织",
+      "target": "家庭展览",
+      "source_id": "S1",
+      "locator": "印刷第315页；教材核验摘页.pdf",
+      "evidence": "教材记载协会在斯德哥尔摩举办家庭展览",
+      "quote": "1917年，瑞典手工艺与设计协会在斯德哥尔摩举办"
+    },
+    {
+      "id": "E04",
+      "year": "1917",
+      "source": "家庭展览",
+      "relation": "目标受众",
+      "target": "工人阶级",
+      "source_id": "S1",
+      "locator": "印刷第315页；教材核验摘页.pdf",
+      "evidence": "展览提出把良好设计带给工人阶级",
+      "quote": "将良好的设计带给工人阶级"
+    },
+    {
+      "id": "E05",
+      "year": "1917",
+      "source": "家庭展览",
+      "relation": "展示",
+      "target": "小公寓样板间",
+      "source_id": "S1",
+      "locator": "印刷第315页；教材核验摘页.pdf",
+      "evidence": "教材记载面向小公寓的样板间",
+      "quote": "为小公寓设计的23例样板间"
+    },
+    {
+      "id": "E06",
+      "year": "1917",
+      "source": "阿斯普朗德",
+      "relation": "设计",
+      "target": "样板间",
+      "source_id": "S1",
+      "locator": "印刷第315页；教材核验摘页.pdf",
+      "evidence": "教材列阿斯普朗德为样板间设计者",
+      "quote": "阿斯普朗德(GunarAsplund"
+    },
+    {
+      "id": "E07",
+      "year": "1917",
+      "source": "卡尔·玛姆斯登",
+      "relation": "设计",
+      "target": "样板间",
+      "source_id": "S1",
+      "locator": "印刷第315页；教材核验摘页.pdf",
+      "evidence": "教材列玛姆斯登为样板间设计者",
+      "quote": "玛姆斯登(CarlMalmsten,1888—1972)设计的样板间"
+    },
+    {
+      "id": "E08",
+      "year": "1917",
+      "source": "样板间",
+      "relation": "陈设",
+      "target": "家具与日用器物",
+      "source_id": "S1",
+      "locator": "印刷第315页；教材核验摘页.pdf",
+      "evidence": "样板间含朴素家具、玻璃和陶瓷等",
+      "quote": "朴实无华的家具及玻璃器皿、瓷器"
+    },
+    {
+      "id": "E09",
+      "year": "1917",
+      "source": "家庭展览",
+      "relation": "要求标价",
+      "target": "展出商品",
+      "source_id": "S1",
+      "locator": "印刷第315页；教材核验摘页.pdf",
+      "evidence": "教材称设计者需向消费者标明费用",
+      "quote": "向消费者标明他们产品的花费"
+    },
+    {
+      "id": "E10",
+      "year": "1917",
+      "source": "威廉·科格",
+      "relation": "任职",
+      "target": "古斯塔夫斯贝里",
+      "source_id": "S1",
+      "locator": "印刷第315页；教材核验摘页.pdf",
+      "evidence": "科格1917年进入陶瓷厂",
+      "quote": "1917年加入古斯塔夫斯贝里陶瓷厂"
+    },
+    {
+      "id": "E11",
+      "year": "1917",
+      "source": "威廉·科格",
+      "relation": "设计",
+      "target": "蓝色百合 Liljeblå",
+      "source_id": "S1",
+      "locator": "印刷第315页；教材核验摘页.pdf",
+      "evidence": "科格为工厂设计蓝色百合餐具",
+      "quote": "名为\"蓝色百合\""
+    },
+    {
+      "id": "E12",
+      "year": "1917",
+      "source": "蓝色百合 Liljeblå",
+      "relation": "生产方",
+      "target": "古斯塔夫斯贝里",
+      "source_id": "S1",
+      "locator": "印刷第315页；教材核验摘页.pdf",
+      "evidence": "教材说明餐具与陶瓷厂的生产关系",
+      "quote": "科格设计的成套餐具"
+    },
+    {
+      "id": "E13",
+      "year": "1917",
+      "source": "蓝色百合 Liljeblå",
+      "relation": "目标受众",
+      "target": "工人阶级",
+      "source_id": "S1",
+      "locator": "印刷第315页；教材核验摘页.pdf",
+      "evidence": "教材把餐具描述为面向工人阶级的低价产品",
+      "quote": "针对工人阶级而进行的陶瓷设计"
+    },
+    {
+      "id": "E14",
+      "year": "1917",
+      "source": "蓝色百合 Liljeblå",
+      "relation": "主要购买者",
+      "target": "进步知识分子",
+      "source_id": "S1",
+      "locator": "印刷第315页；教材核验摘页.pdf",
+      "evidence": "教材称购买者主要是进步知识分子",
+      "quote": "购买者主要是进步的知识分子"
+    },
+    {
+      "id": "E15",
+      "year": "1917",
+      "source": "蓝色百合 Liljeblå",
+      "relation": "展出于",
+      "target": "家庭展览",
+      "source_id": "S2",
+      "locator": "Nationalmuseum网页，Liljeblå条目，Description段",
+      "evidence": "国家博物馆确认Liljeblå在1917年家庭展览亮相",
+      "quote": "Liljeblå service for Gustavsberg was presented at the Homes Exhibition of 1917"
+    },
+    {
+      "id": "E16",
+      "year": "1919",
+      "source": "格雷格尔·波尔森",
+      "relation": "出版",
+      "target": "《更美好的日用品》",
+      "source_id": "S1",
+      "locator": "印刷第314页；教材核验摘页.pdf",
+      "evidence": "教材记录其1919年著作及大众日用品主张",
+      "quote": "波尔森于1919年出版的重要"
+    },
+    {
+      "id": "E17",
+      "year": "1919",
+      "source": "《更美好的日用品》",
+      "relation": "倡议",
+      "target": "批量生产与大众共享",
+      "source_id": "S1",
+      "locator": "印刷第315页；教材核验摘页.pdf",
+      "evidence": "教材转述波尔森以工业化扩大美的可得性",
+      "quote": "这种美的形式通过批量化生产可以使人人共享"
+    },
+    {
+      "id": "E18",
+      "year": "1920–1933",
+      "source": "格雷格尔·波尔森",
+      "relation": "任会长",
+      "target": "瑞典手工艺与设计协会",
+      "source_id": "S1",
+      "locator": "印刷第314页；教材核验摘页.pdf",
+      "evidence": "教材给出波尔森任协会会长的年份",
+      "quote": "1920至1933年间任协会会长"
+    },
+    {
+      "id": "E19",
+      "year": "1925",
+      "source": "瑞典馆",
+      "relation": "采用风格",
+      "target": "新古典主义",
+      "source_id": "S1",
+      "locator": "印刷第316页；教材核验摘页.pdf",
+      "evidence": "教材记载巴黎博览会瑞典馆的国家形象策略",
+      "quote": "瑞典展馆被设计成新古典主义式风格"
+    },
+    {
+      "id": "E20",
+      "year": "1925",
+      "source": "阿斯普朗德",
+      "relation": "设计",
+      "target": "赛纳椅",
+      "source_id": "S1",
+      "locator": "印刷第316页；教材核验摘页.pdf",
+      "evidence": "教材将昂贵的赛纳椅归于阿斯普朗德",
+      "quote": "赛纳椅(Senna)"
+    },
+    {
+      "id": "E21",
+      "year": "1920年代末",
+      "source": "功能主义者",
+      "relation": "争论于",
+      "target": "传统主义者",
+      "source_id": "S1",
+      "locator": "印刷第319页；教材核验摘页.pdf",
+      "evidence": "教材记载两派围绕家居与工匠地位的争论；原页印刷为funkis，OCR提取误作ftinkis",
+      "quote": "功能主义（funkis）与传统主义（tradis）之间的争论加剧"
+    },
+    {
+      "id": "E22",
+      "year": "1930",
+      "source": "格雷格尔·波尔森",
+      "relation": "组织",
+      "target": "斯德哥尔摩展览",
+      "source_id": "S1",
+      "locator": "印刷第319页；教材核验摘页.pdf",
+      "evidence": "教材记载波尔森主导展览组织",
+      "quote": "在1930年，波尔森带领组织了斯德哥尔摩展览"
+    },
+    {
+      "id": "E23",
+      "year": "1930",
+      "source": "阿斯普朗德",
+      "relation": "设计主体结构",
+      "target": "斯德哥尔摩展览",
+      "source_id": "S1",
+      "locator": "印刷第319页；教材核验摘页.pdf",
+      "evidence": "教材列出展览主体建筑的设计者",
+      "quote": "阿斯普朗德设计了其主体结构"
+    },
+    {
+      "id": "E24",
+      "year": "1930",
+      "source": "斯德哥尔摩展览",
+      "relation": "展示",
+      "target": "家居用品",
+      "source_id": "S1",
+      "locator": "印刷第319页；教材核验摘页.pdf",
+      "evidence": "展览包含家具、纺织、玻璃、陶瓷等",
+      "quote": "展出的是全系列的家居用品"
+    },
+    {
+      "id": "E25",
+      "year": "1930",
+      "source": "斯德哥尔摩展览",
+      "relation": "展示",
+      "target": "低成本室内空间",
+      "source_id": "S1",
+      "locator": "印刷第319页；教材核验摘页.pdf",
+      "evidence": "教材记载低成本的工作间和公共设施室内空间",
+      "quote": "酒店内部的廉价结构"
+    },
+    {
+      "id": "E26",
+      "year": "1930",
+      "source": "斯德哥尔摩展览",
+      "relation": "约四百万次参观",
+      "target": "公众",
+      "source_id": "S3",
+      "locator": "ArkDes网页，导言第2段",
+      "evidence": "ArkDes记载约四百万次参观；不是购买人数",
+      "quote": "four million people visit the Stockholm Exhibition"
+    },
+    {
+      "id": "E27",
+      "year": "1931",
+      "source": "《接受》宣言",
+      "relation": "倡议",
+      "target": "功能主义与标准化",
+      "source_id": "S1",
+      "locator": "印刷第320页；教材核验摘页.pdf",
+      "evidence": "教材将宣言置于1931年展览后",
+      "quote": "发行了一本宣言书来支持功能主义"
+    },
+    {
+      "id": "E28",
+      "year": "1933",
+      "source": "威廉·科格",
+      "relation": "设计",
+      "target": "Praktika餐具",
+      "source_id": "S1",
+      "locator": "印刷第319页；教材核验摘页.pdf",
+      "evidence": "教材记载科格为古斯塔夫斯贝里设计Praktika",
+      "quote": "威廉•科格在1933年为古斯塔夫斯贝里"
+    },
+    {
+      "id": "E29",
+      "year": "1933",
+      "source": "Praktika餐具",
+      "relation": "结构适应",
+      "target": "小空间储物",
+      "source_id": "S1",
+      "locator": "印刷第320页；教材核验摘页.pdf",
+      "evidence": "餐盘可彼此套叠以节省储物空间",
+      "quote": "盘子还被设计成可以彼此间嵌套"
+    },
+    {
+      "id": "E30",
+      "year": "1933",
+      "source": "Praktika餐具",
+      "relation": "市场接受",
+      "target": "市场吸引力不及Eva椅",
+      "source_id": "S1",
+      "locator": "印刷第320页；教材核验摘页.pdf",
+      "evidence": "教材称Praktika受到好评，其对瑞典大众市场的吸引力不及Eva椅",
+      "quote": "没有像马森设计于1934年的Eva椅那样吸引瑞典的大众市场"
+    },
+    {
+      "id": "E31",
+      "year": "1934",
+      "source": "Eva椅",
+      "relation": "生产受限",
+      "target": "既有家具制造体系",
+      "source_id": "S1",
+      "locator": "印刷第320页；教材核验摘页.pdf",
+      "evidence": "教材记载马森最初难找到制造商",
+      "quote": "找不到现有的制造商来生产这种椅子"
+    },
+    {
+      "id": "E32",
+      "year": "1937",
+      "source": "瑞典合作联盟",
+      "relation": "收购",
+      "target": "古斯塔夫斯贝里",
+      "source_id": "S1",
+      "locator": "印刷第320页；教材核验摘页.pdf",
+      "evidence": "教材记载1937年收购及其后社会需求导向",
+      "quote": "1937年被瑞典合作联盟"
+    },
+    {
+      "id": "E33",
+      "year": "1934",
+      "source": "Praktika餐具",
+      "relation": "展出于",
+      "target": "1934标准展览",
+      "source_id": "S2",
+      "locator": "Nationalmuseum，Designmagasinet，Praktika条目Description",
+      "quote": "presented at the 1934 Standard exhibition",
+      "evidence": "国家博物馆记载Praktika餐具在1934年标准化展览展出"
+    },
+    {
+      "id": "E34",
+      "year": "1934",
+      "source": "Praktika餐具",
+      "relation": "公众反应",
+      "target": "反响冷淡",
+      "source_id": "S2",
+      "locator": "Nationalmuseum，Designmagasinet，Praktika条目Description",
+      "quote": "aroused scant interest",
+      "evidence": "馆方称该系列反响冷淡，数年后停产"
+    },
+    {
+      "id": "E35",
+      "year": "1930年代",
+      "source": "Praktika储物柜",
+      "relation": "制造方",
+      "target": "古斯塔夫斯贝里",
+      "source_id": "S4",
+      "locator": "馆藏编号NMK 353/2016，Artist/Maker与Dates Made",
+      "quote": "Manufacturer: Gustavsberg",
+      "evidence": "馆藏目录记录同名Praktika储物柜由古斯塔夫斯贝里制造，年代为1930年代；与餐具分别著录"
+    }
+  ],
+  "statistics": {
+    "sources": 4,
+    "knowledge_units": 35,
+    "edges": 35,
+    "nodes": 38,
+    "relation_types": 25,
+    "node_kinds": 6,
+    "source_checked": 35
+  }
+}
