@@ -1,5 +1,7 @@
 # 从“人人共享”到“谁在购买”：1917—1933年瑞典日用设计民主化的三次转译
 
+**[在线打开《世界设计史》全书知识蒸馏工作台](https://rawcdn.githack.com/Xia1-svg/swedish-everyday-design-democratization-1917-1933/c2e487dcdce0f877ca7409ff260cb9d1e11e92e5/book-system/index.html)**
+
 《设计史论》课程瑞典专题。研究围绕设计改革提出的普及目标、展览中的公众与日用品的实际购买者展开。
 
 - [专题作业全部文件](coursework/)
