@@ -11,10 +11,10 @@
 - [专题作业全部文件](coursework/)
 - [知识库建设报告](coursework/知识库建设报告.docx)
 - [专题史论论文](coursework/专题史论论文.docx)
-- [动态知识图谱](coursework/动态知识图谱.html)（下载后用浏览器打开）
+- [在线打开瑞典专题动态图谱](https://rawcdn.githack.com/Xia1-svg/swedish-everyday-design-democratization-1917-1933/62816a95a873dd02b5b81ef325a354e3a1199e95/coursework/%E5%8A%A8%E6%80%81%E7%9F%A5%E8%AF%86%E5%9B%BE%E8%B0%B1.html)
 - [知识关系表](coursework/知识关系.csv)
 - [建库系统及运行说明](SYSTEM.md)
 
 ## 《世界设计史》两卷全书作业
 
-[全书知识蒸馏系统与 37 章目录](book-system/) · [全书知识库建设报告](book-system/世界设计史两卷全书知识库建设报告.docx) · [全书动态图谱](book-system/动态知识图谱.html)
+[全书知识蒸馏系统与 37 章目录](book-system/) · [全书知识库建设报告](book-system/世界设计史两卷全书知识库建设报告.docx) · [在线打开全书动态图谱](https://rawcdn.githack.com/Xia1-svg/swedish-everyday-design-democratization-1917-1933/62816a95a873dd02b5b81ef325a354e3a1199e95/book-system/%E5%8A%A8%E6%80%81%E7%9F%A5%E8%AF%86%E5%9B%BE%E8%B0%B1.html)
