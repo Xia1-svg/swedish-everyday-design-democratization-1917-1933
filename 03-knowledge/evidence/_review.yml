@@ -1,0 +1,288 @@
+{
+  "evd-ellen-key-001": {
+    "evidence_id": "evd-ellen-key-001",
+    "claim_ids": [
+      "claim-ellen-key-01"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "AI辅助原文判读",
+    "note": "出处中的短引与定位上下文支持该字段，结论按来源原有范围著录。"
+  },
+  "evd-gregor-paulsson-001": {
+    "evidence_id": "evd-gregor-paulsson-001",
+    "claim_ids": [
+      "claim-gregor-paulsson-01"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "AI辅助原文判读",
+    "note": "出处中的短引与定位上下文支持该字段，结论按来源原有范围著录。"
+  },
+  "evd-gunnar-asplund-001": {
+    "evidence_id": "evd-gunnar-asplund-001",
+    "claim_ids": [
+      "claim-gunnar-asplund-01"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "AI辅助原文判读",
+    "note": "出处中的短引与定位上下文支持该字段，结论按来源原有范围著录。"
+  },
+  "evd-carl-malmsten-001": {
+    "evidence_id": "evd-carl-malmsten-001",
+    "claim_ids": [
+      "claim-carl-malmsten-01"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "AI辅助原文判读",
+    "note": "出处中的短引与定位上下文支持该字段，结论按来源原有范围著录。"
+  },
+  "evd-wilhelm-kage-001": {
+    "evidence_id": "evd-wilhelm-kage-001",
+    "claim_ids": [
+      "claim-wilhelm-kage-01"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "AI辅助原文判读",
+    "note": "出处中的短引与定位上下文支持该字段，结论按来源原有范围著录。"
+  },
+  "evd-crafts-society-001": {
+    "evidence_id": "evd-crafts-society-001",
+    "claim_ids": [
+      "claim-crafts-society-01"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "AI辅助原文判读",
+    "note": "出处中的短引与定位上下文支持该字段，结论按来源原有范围著录。"
+  },
+  "evd-gustavsberg-001": {
+    "evidence_id": "evd-gustavsberg-001",
+    "claim_ids": [
+      "claim-gustavsberg-01"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "AI辅助原文判读",
+    "note": "出处中的短引与定位上下文支持该字段，结论按来源原有范围著录。"
+  },
+  "evd-cooperative-union-001": {
+    "evidence_id": "evd-cooperative-union-001",
+    "claim_ids": [
+      "claim-cooperative-union-01"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "AI辅助原文判读",
+    "note": "出处中的短引与定位上下文支持该字段，结论按来源原有范围著录。"
+  },
+  "evd-home-exhibition-1917-001": {
+    "evidence_id": "evd-home-exhibition-1917-001",
+    "claim_ids": [
+      "claim-home-exhibition-1917-01"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "AI辅助原文判读",
+    "note": "出处中的短引与定位上下文支持该字段，结论按来源原有范围著录。"
+  },
+  "evd-stockholm-exhibition-1930-001": {
+    "evidence_id": "evd-stockholm-exhibition-1930-001",
+    "claim_ids": [
+      "claim-stockholm-exhibition-1930-01"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "AI辅助原文判读",
+    "note": "出处中的短引与定位上下文支持该字段，结论按来源原有范围著录。"
+  },
+  "evd-standard-exhibition-1934-001": {
+    "evidence_id": "evd-standard-exhibition-1934-001",
+    "claim_ids": [
+      "claim-standard-exhibition-1934-01"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "AI辅助原文判读",
+    "note": "出处中的短引与定位上下文支持该字段，结论按来源原有范围著录。"
+  },
+  "evd-swedish-pavilion-1925-001": {
+    "evidence_id": "evd-swedish-pavilion-1925-001",
+    "claim_ids": [
+      "claim-swedish-pavilion-1925-01"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "AI辅助原文判读",
+    "note": "出处中的短引与定位上下文支持该字段，结论按来源原有范围著录。"
+  },
+  "evd-liljebla-001": {
+    "evidence_id": "evd-liljebla-001",
+    "claim_ids": [
+      "claim-liljebla-01"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "AI辅助原文判读",
+    "note": "出处中的短引与定位上下文支持该字段，结论按来源原有范围著录。"
+  },
+  "evd-senna-chair-001": {
+    "evidence_id": "evd-senna-chair-001",
+    "claim_ids": [
+      "claim-senna-chair-01"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "AI辅助原文判读",
+    "note": "出处中的短引与定位上下文支持该字段，结论按来源原有范围著录。"
+  },
+  "evd-praktika-tableware-001": {
+    "evidence_id": "evd-praktika-tableware-001",
+    "claim_ids": [
+      "claim-praktika-tableware-01"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "AI辅助原文判读",
+    "note": "出处中的短引与定位上下文支持该字段，结论按来源原有范围著录。"
+  },
+  "evd-eva-chair-001": {
+    "evidence_id": "evd-eva-chair-001",
+    "claim_ids": [
+      "claim-eva-chair-01"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "AI辅助原文判读",
+    "note": "出处中的短引与定位上下文支持该字段，结论按来源原有范围著录。"
+  },
+  "evd-praktika-cupboard-001": {
+    "evidence_id": "evd-praktika-cupboard-001",
+    "claim_ids": [
+      "claim-praktika-cupboard-01"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "AI辅助原文判读",
+    "note": "出处中的短引与定位上下文支持该字段，结论按来源原有范围著录。"
+  },
+  "evd-beauty-for-all-001": {
+    "evidence_id": "evd-beauty-for-all-001",
+    "claim_ids": [
+      "claim-beauty-for-all-01"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "AI辅助原文判读",
+    "note": "出处中的短引与定位上下文支持该字段，结论按来源原有范围著录。"
+  },
+  "evd-better-things-001": {
+    "evidence_id": "evd-better-things-001",
+    "claim_ids": [
+      "claim-better-things-01"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "AI辅助原文判读",
+    "note": "出处中的短引与定位上下文支持该字段，结论按来源原有范围著录。"
+  },
+  "evd-acceptera-001": {
+    "evidence_id": "evd-acceptera-001",
+    "claim_ids": [
+      "claim-acceptera-01"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "AI辅助原文判读",
+    "note": "出处中的短引与定位上下文支持该字段，结论按来源原有范围著录。"
+  },
+  "evd-liljebla-002": {
+    "evidence_id": "evd-liljebla-002",
+    "claim_ids": [
+      "claim-liljebla-02"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "AI辅助原文判读",
+    "note": "记录设计定位，不能用于推断实际购买规模。"
+  },
+  "evd-liljebla-003": {
+    "evidence_id": "evd-liljebla-003",
+    "claim_ids": [
+      "claim-liljebla-03"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "AI辅助原文判读",
+    "note": "这是教材对主要购买者的描述，未提供销售明细。"
+  },
+  "evd-praktika-tableware-002": {
+    "evidence_id": "evd-praktika-tableware-002",
+    "claim_ids": [
+      "claim-praktika-tableware-02"
+    ],
+    "stance": "supports",
+    "support_review": "partial",
+    "reviewed": true,
+    "review_method": "AI辅助原文判读",
+    "note": "同一段前后句分别支持套叠结构与小空间用途，须合读。"
+  },
+  "evd-praktika-tableware-003": {
+    "evidence_id": "evd-praktika-tableware-003",
+    "claim_ids": [
+      "claim-praktika-tableware-02"
+    ],
+    "stance": "supports",
+    "support_review": "partial",
+    "reviewed": true,
+    "review_method": "AI辅助原文判读",
+    "note": "同一段前后句分别支持套叠结构与小空间用途，须合读。"
+  },
+  "evd-praktika-tableware-004": {
+    "evidence_id": "evd-praktika-tableware-004",
+    "claim_ids": [
+      "claim-praktika-tableware-03"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "AI辅助原文判读",
+    "note": "馆方记载展览反响。现有条目无可计算的购买数据。"
+  },
+  "evd-praktika-tableware-005": {
+    "evidence_id": "evd-praktika-tableware-005",
+    "claim_ids": [
+      "claim-praktika-tableware-04"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "AI辅助原文判读",
+    "note": "结论只保留比较，不能延伸为毫无市场。"
+  }
+}

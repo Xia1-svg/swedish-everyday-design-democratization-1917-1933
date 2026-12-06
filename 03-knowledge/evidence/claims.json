@@ -1,0 +1,228 @@
+[
+  {
+    "claim_id": "claim-ellen-key-01",
+    "ku_id": "ellen-key",
+    "field": "生卒",
+    "claim": "1849—1926年。",
+    "evidence_ids": [
+      "evd-ellen-key-001"
+    ]
+  },
+  {
+    "claim_id": "claim-gregor-paulsson-01",
+    "ku_id": "gregor-paulsson",
+    "field": "身份",
+    "claim": "教材称他是艺术史家。",
+    "evidence_ids": [
+      "evd-gregor-paulsson-001"
+    ]
+  },
+  {
+    "claim_id": "claim-gunnar-asplund-01",
+    "ku_id": "gunnar-asplund",
+    "field": "身份",
+    "claim": "教材将其介绍为瑞典建筑师和设计师。",
+    "evidence_ids": [
+      "evd-gunnar-asplund-001"
+    ]
+  },
+  {
+    "claim_id": "claim-carl-malmsten-01",
+    "ku_id": "carl-malmsten",
+    "field": "身份",
+    "claim": "教材在功能主义争论中称其为家具设计师。",
+    "evidence_ids": [
+      "evd-carl-malmsten-001"
+    ]
+  },
+  {
+    "claim_id": "claim-wilhelm-kage-01",
+    "ku_id": "wilhelm-kage",
+    "field": "职业背景",
+    "claim": "教材记载他此前从事海报设计。",
+    "evidence_ids": [
+      "evd-wilhelm-kage-001"
+    ]
+  },
+  {
+    "claim_id": "claim-crafts-society-01",
+    "ku_id": "crafts-society",
+    "field": "职能",
+    "claim": "教材记载协会曾设机构为艺术家联系工业界工作。",
+    "evidence_ids": [
+      "evd-crafts-society-001"
+    ]
+  },
+  {
+    "claim_id": "claim-gustavsberg-01",
+    "ku_id": "gustavsberg",
+    "field": "机构性质",
+    "claim": "教材明确称其为陶瓷厂。",
+    "evidence_ids": [
+      "evd-gustavsberg-001"
+    ]
+  },
+  {
+    "claim_id": "claim-cooperative-union-01",
+    "ku_id": "cooperative-union",
+    "field": "机构称谓",
+    "claim": "教材括注为瑞典合作批发协会。",
+    "evidence_ids": [
+      "evd-cooperative-union-001"
+    ]
+  },
+  {
+    "claim_id": "claim-home-exhibition-1917-01",
+    "ku_id": "home-exhibition-1917",
+    "field": "展示数量",
+    "claim": "教材记载为小公寓设计了23例样板间。",
+    "evidence_ids": [
+      "evd-home-exhibition-1917-001"
+    ]
+  },
+  {
+    "claim_id": "claim-stockholm-exhibition-1930-01",
+    "ku_id": "stockholm-exhibition-1930",
+    "field": "参观规模",
+    "claim": "ArkDes称约有四百万人参观。",
+    "evidence_ids": [
+      "evd-stockholm-exhibition-1930-001"
+    ]
+  },
+  {
+    "claim_id": "claim-standard-exhibition-1934-01",
+    "ku_id": "standard-exhibition-1934",
+    "field": "地点",
+    "claim": "国家博物馆说明展览在Liljevalchs举行。",
+    "evidence_ids": [
+      "evd-standard-exhibition-1934-001"
+    ]
+  },
+  {
+    "claim_id": "claim-swedish-pavilion-1925-01",
+    "ku_id": "swedish-pavilion-1925",
+    "field": "建筑风格",
+    "claim": "教材将该展馆描述为新古典主义。",
+    "evidence_ids": [
+      "evd-swedish-pavilion-1925-001"
+    ]
+  },
+  {
+    "claim_id": "claim-liljebla-01",
+    "ku_id": "liljebla",
+    "field": "视觉特征",
+    "claim": "教材描述其带蓝色花朵和边饰。",
+    "evidence_ids": [
+      "evd-liljebla-001"
+    ]
+  },
+  {
+    "claim_id": "claim-senna-chair-01",
+    "ku_id": "senna-chair",
+    "field": "用材",
+    "claim": "教材列出红木、皮革和象牙。",
+    "evidence_ids": [
+      "evd-senna-chair-001"
+    ]
+  },
+  {
+    "claim_id": "claim-praktika-tableware-01",
+    "ku_id": "praktika-tableware",
+    "field": "碗碟装饰",
+    "claim": "教材记载碗碟上有简易绿色圆环。",
+    "evidence_ids": [
+      "evd-praktika-tableware-001"
+    ]
+  },
+  {
+    "claim_id": "claim-eva-chair-01",
+    "ku_id": "eva-chair",
+    "field": "用材",
+    "claim": "教材描述其由弯曲压层木和网状织物制成。",
+    "evidence_ids": [
+      "evd-eva-chair-001"
+    ]
+  },
+  {
+    "claim_id": "claim-praktika-cupboard-01",
+    "ku_id": "praktika-cupboard",
+    "field": "馆藏编号",
+    "claim": "NMK 353/2016。",
+    "evidence_ids": [
+      "evd-praktika-cupboard-001"
+    ]
+  },
+  {
+    "claim_id": "claim-beauty-for-all-01",
+    "ku_id": "beauty-for-all",
+    "field": "原语题名",
+    "claim": "瑞典国家图书馆目录著录为 Skönhet för alla。",
+    "evidence_ids": [
+      "evd-beauty-for-all-001"
+    ]
+  },
+  {
+    "claim_id": "claim-better-things-01",
+    "ku_id": "better-things",
+    "field": "年份",
+    "claim": "MoMA英文版出版说明将原作标为1919年。",
+    "evidence_ids": [
+      "evd-better-things-001"
+    ]
+  },
+  {
+    "claim_id": "claim-acceptera-01",
+    "ku_id": "acceptera",
+    "field": "年份",
+    "claim": "MoMA出版说明将原作标为1931年。",
+    "evidence_ids": [
+      "evd-acceptera-001"
+    ]
+  },
+  {
+    "claim_id": "claim-liljebla-02",
+    "ku_id": "liljebla",
+    "field": "目标受众",
+    "claim": "教材记载设计面向工人阶级。",
+    "evidence_ids": [
+      "evd-liljebla-002"
+    ]
+  },
+  {
+    "claim_id": "claim-liljebla-03",
+    "ku_id": "liljebla",
+    "field": "主要购买者",
+    "claim": "教材称主要购买者为进步知识分子。",
+    "evidence_ids": [
+      "evd-liljebla-003"
+    ]
+  },
+  {
+    "claim_id": "claim-praktika-tableware-02",
+    "ku_id": "praktika-tableware",
+    "field": "套叠与存放",
+    "claim": "盘子可互相套叠，适合较小的储藏隔间。",
+    "evidence_ids": [
+      "evd-praktika-tableware-002",
+      "evd-praktika-tableware-003"
+    ]
+  },
+  {
+    "claim_id": "claim-praktika-tableware-03",
+    "ku_id": "praktika-tableware",
+    "field": "展示反响",
+    "claim": "馆方记载1934年展出时反响冷淡。",
+    "evidence_ids": [
+      "evd-praktika-tableware-004"
+    ]
+  },
+  {
+    "claim_id": "claim-praktika-tableware-04",
+    "ku_id": "praktika-tableware",
+    "field": "市场接受的比较",
+    "claim": "教材认为Praktika在瑞典大众市场上的吸引力不及Eva椅。",
+    "evidence_ids": [
+      "evd-praktika-tableware-005"
+    ]
+  }
+]

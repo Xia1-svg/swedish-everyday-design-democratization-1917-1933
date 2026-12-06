@@ -1,0 +1,23 @@
+{
+  "types": {
+    "person": "人物", "family": "家族", "institution": "机构",
+    "polity": "政治主体", "civilization": "文明", "culture": "文化",
+    "place": "地点", "building": "建筑", "work": "作品",
+    "publication": "出版物", "archive": "档案", "term": "术语",
+    "concept": "观念", "event": "事件", "procedure": "工序"
+  },
+  "card_roles": ["subject", "actor", "context", "source_document"],
+  "mention_roles": ["mention_only", "subject_matter", "apparatus"],
+  "sub_types": {
+    "person": ["designer", "architect", "writer", "art-historian"],
+    "institution": ["society", "firm", "federation"],
+    "building": ["exhibition-pavilion"],
+    "work": ["tableware", "furniture"],
+    "publication": ["essays", "pamphlet", "manifesto"],
+    "event": ["exhibition"]
+  },
+  "claim_scope": [
+    "entity_identity_only", "basic_fact", "bibliographic_fact",
+    "source_claim", "interpretive_claim"
+  ]
+}

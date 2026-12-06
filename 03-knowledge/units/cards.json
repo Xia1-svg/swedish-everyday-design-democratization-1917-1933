@@ -1,0 +1,402 @@
+[
+  {
+    "id": "ellen-key",
+    "graph_label": "艾伦·凯",
+    "name_en": "Ellen Key",
+    "type": "person",
+    "sub_type": "writer",
+    "role": "actor",
+    "description_zh": "一位被用于讨论设计与社会改革关系的瑞典作家。",
+    "description_en": "A Swedish writer discussed in connection with design and social reform.",
+    "created": "2026-12-05",
+    "updated": [
+      {
+        "date": "2026-12-05",
+        "note": "分层立卡；纳入既有材料"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "gregor-paulsson",
+    "graph_label": "格雷格尔·波尔森",
+    "name_en": "Gregor Paulsson",
+    "type": "person",
+    "sub_type": "art-historian",
+    "role": "actor",
+    "description_zh": "以日用物品与工业美学为议题的艺术史家。",
+    "description_en": "An art historian concerned with everyday objects and industrial aesthetics.",
+    "created": "2026-12-05",
+    "updated": [
+      {
+        "date": "2026-12-05",
+        "note": "分层立卡；纳入既有材料"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "gunnar-asplund",
+    "graph_label": "阿斯普朗德",
+    "name_en": "Gunnar Asplund",
+    "type": "person",
+    "sub_type": "architect",
+    "role": "actor",
+    "description_zh": "瑞典建筑师与设计师。",
+    "description_en": "A Swedish architect and designer.",
+    "created": "2026-12-05",
+    "updated": [
+      {
+        "date": "2026-12-05",
+        "note": "分层立卡；纳入既有材料"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "carl-malmsten",
+    "graph_label": "卡尔·玛姆斯登",
+    "name_en": "Carl Malmsten",
+    "type": "person",
+    "sub_type": "designer",
+    "role": "actor",
+    "description_zh": "参与瑞典家具设计及工艺讨论的设计师。",
+    "description_en": "A designer involved in Swedish debates about furniture and craft.",
+    "created": "2026-12-05",
+    "updated": [
+      {
+        "date": "2026-12-05",
+        "note": "分层立卡；纳入既有材料"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "wilhelm-kage",
+    "graph_label": "威廉·科格",
+    "name_en": "Wilhelm Kåge",
+    "type": "person",
+    "sub_type": "designer",
+    "role": "actor",
+    "description_zh": "由海报设计转入日用陶瓷设计的设计师。",
+    "description_en": "A designer who moved from poster design into everyday ceramics.",
+    "created": "2026-12-05",
+    "updated": [
+      {
+        "date": "2026-12-05",
+        "note": "分层立卡；纳入既有材料"
+      }
+    ],
+    "status": "active",
+    "analysis": [
+      [
+        "如何从设计师追到两件实物？",
+        "从教材第315页出发，可以把科格的职业经历、他任职的古斯塔夫斯贝里和蓝色百合餐具连起来（E10、E11）。再沿第319页的设计关系 E28 找到 Praktika，就能在同一位设计师的两件作品之间作比较。"
+      ],
+      [
+        "两件餐具适合比较什么？",
+        "蓝色百合的作品卡保留了目标受众与购买者的记载；Praktika 的作品卡保留了套叠收纳与展出反响的材料。可以比较科格的作品如何回应日常生活，再分别追问谁实际接触了它们。若要把陶瓷装饰归因于他早年的海报经验，还需设计草图、书信或访谈作为依据。"
+      ]
+    ]
+  },
+  {
+    "id": "crafts-society",
+    "graph_label": "瑞典手工艺与设计协会",
+    "name_en": "Swedish Society of Crafts and Design",
+    "type": "institution",
+    "sub_type": "society",
+    "role": "actor",
+    "description_zh": "参与组织瑞典设计展览与推动设计合作的协会。",
+    "description_en": "A society involved in Swedish design exhibitions and design collaboration.",
+    "created": "2026-12-05",
+    "updated": [
+      {
+        "date": "2026-12-05",
+        "note": "分层立卡；纳入既有材料"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "gustavsberg",
+    "graph_label": "古斯塔夫斯贝里",
+    "name_en": "Gustavsberg",
+    "type": "institution",
+    "sub_type": "firm",
+    "role": "actor",
+    "description_zh": "此处指瑞典陶瓷厂。",
+    "description_en": "Here the name refers to the Swedish ceramic manufacturer.",
+    "created": "2026-12-05",
+    "updated": [
+      {
+        "date": "2026-12-05",
+        "note": "分层立卡；纳入既有材料"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "cooperative-union",
+    "graph_label": "瑞典合作联盟",
+    "name_en": "Swedish Cooperative Union",
+    "type": "institution",
+    "sub_type": "federation",
+    "role": "actor",
+    "description_zh": "瑞典合作组织，在本研究中涉及陶瓷厂沿革。",
+    "description_en": "A Swedish cooperative organization relevant to the history of the ceramic factory.",
+    "created": "2026-12-05",
+    "updated": [
+      {
+        "date": "2026-12-05",
+        "note": "分层立卡；纳入既有材料"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "home-exhibition-1917",
+    "graph_label": "家庭展览",
+    "name_en": "Home Exhibition of 1917",
+    "type": "event",
+    "sub_type": "exhibition",
+    "role": "subject",
+    "description_zh": "1917年斯德哥尔摩的家居展览。",
+    "description_en": "A 1917 exhibition of domestic design in Stockholm.",
+    "created": "2026-12-05",
+    "updated": [
+      {
+        "date": "2026-12-05",
+        "note": "分层立卡；纳入既有材料"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "stockholm-exhibition-1930",
+    "graph_label": "斯德哥尔摩展览",
+    "name_en": "Stockholm Exhibition of 1930",
+    "type": "event",
+    "sub_type": "exhibition",
+    "role": "subject",
+    "description_zh": "1930年集中展示瑞典功能主义建筑和日用品的展览。",
+    "description_en": "A 1930 exhibition of Swedish functionalist architecture and everyday objects.",
+    "created": "2026-12-05",
+    "updated": [
+      {
+        "date": "2026-12-05",
+        "note": "分层立卡；纳入既有材料"
+      }
+    ],
+    "status": "active",
+    "analysis": [
+      [
+        "谁让这场展览成为公众可以进入的空间？",
+        "教材第319页分别记录了波尔森的组织工作（E22）与阿斯普朗德对主体展览结构的设计（E23）。前一条适合追问展览如何组织，后一条适合追问功能主义如何通过建筑呈现给观众。"
+      ],
+      [
+        "四百万这个数字能支持什么判断？",
+        "ArkDes 导言第2段给出了约四百万的参观规模，可以据此讨论展览的公共影响范围。要判断观众回家后是否采用了展出的家具或生活方式，还需要观众调查、家庭记录或后续消费资料。"
+      ]
+    ]
+  },
+  {
+    "id": "standard-exhibition-1934",
+    "graph_label": "1934标准展览",
+    "name_en": "Standard Exhibition of 1934",
+    "type": "event",
+    "sub_type": "exhibition",
+    "role": "subject",
+    "description_zh": "与日用器物标准化有关的1934年展览。",
+    "description_en": "A 1934 exhibition relevant to the standardization of household objects.",
+    "created": "2026-12-05",
+    "updated": [
+      {
+        "date": "2026-12-05",
+        "note": "分层立卡；纳入既有材料"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "swedish-pavilion-1925",
+    "graph_label": "瑞典馆",
+    "name_en": "Swedish Pavilion at the 1925 Paris Exhibition",
+    "type": "building",
+    "sub_type": "exhibition-pavilion",
+    "role": "subject",
+    "description_zh": "1925年巴黎博览会上的瑞典展馆。",
+    "description_en": "The Swedish Pavilion at the 1925 Paris exhibition.",
+    "created": "2026-12-05",
+    "updated": [
+      {
+        "date": "2026-12-05",
+        "note": "分层立卡；纳入既有材料"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "liljebla",
+    "graph_label": "蓝色百合 Liljeblå",
+    "name_en": "Liljeblå",
+    "type": "work",
+    "sub_type": "tableware",
+    "role": "subject",
+    "description_zh": "带蓝花装饰的成套餐具。",
+    "description_en": "A table service decorated with blue flowers.",
+    "created": "2026-12-05",
+    "updated": [
+      {
+        "date": "2026-12-05",
+        "note": "分层立卡；纳入既有材料"
+      }
+    ],
+    "status": "active",
+    "analysis": [
+      [
+        "谁是这套餐具的受众？",
+        "教材在第315页分别谈到科格设计时面向的工人阶级，以及后来购买餐具的进步知识分子。前者回答“为谁设计”，后者回答“谁在买”。把两句并读，才能看出设计目标与购买人群之间的距离。"
+      ],
+      [
+        "怎样解释这段距离？",
+        "同页对蓝色花朵与边饰的描写可以用来辨认作品。要判断装饰、售价或销售渠道是否影响购买，还需要同期价目表或销售记录。教材此处也没有给出各类购买者的比例。"
+      ]
+    ]
+  },
+  {
+    "id": "senna-chair",
+    "graph_label": "赛纳椅",
+    "name_en": "Senna Chair",
+    "type": "work",
+    "sub_type": "furniture",
+    "role": "subject",
+    "description_zh": "教材用于讨论1925年展览语境的座椅。",
+    "description_en": "A chair discussed by the textbook in the context of the 1925 exhibition.",
+    "created": "2026-12-05",
+    "updated": [
+      {
+        "date": "2026-12-05",
+        "note": "分层立卡；纳入既有材料"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "praktika-tableware",
+    "graph_label": "Praktika餐具",
+    "name_en": "Praktika Tableware",
+    "type": "work",
+    "sub_type": "tableware",
+    "role": "subject",
+    "description_zh": "1930年代与小空间收纳有关的陶器餐具。",
+    "description_en": "A 1930s earthenware service relevant to storage in small spaces.",
+    "created": "2026-12-05",
+    "updated": [
+      {
+        "date": "2026-12-05",
+        "note": "分层立卡；纳入既有材料"
+      }
+    ],
+    "status": "active",
+    "analysis": [
+      [
+        "小空间如何影响餐具的设计？",
+        "教材第320页将盘子的套叠结构与较小的收纳隔间连在一起。绿色圆环回答的是碗碟怎样装饰，套叠回答的是一摞盘子怎样放进去。讨论住宅空间时，后一个细节能直接支撑论点。"
+      ],
+      [
+        "展示反响与市场接受如何比较？",
+        "Nationalmuseum 的条目描述展出时兴趣寥寥（S2）。教材则借 Eva 椅比较两件产品吸引大众市场的程度（S1，第320页）。两者观察的场合不同。若要估计餐具实际售出多少套，还需厂方账册或订单。"
+      ]
+    ]
+  },
+  {
+    "id": "eva-chair",
+    "graph_label": "Eva椅",
+    "name_en": "Eva Chair",
+    "type": "work",
+    "sub_type": "furniture",
+    "role": "subject",
+    "description_zh": "用于比较不同日用设计市场接受情况的座椅。",
+    "description_en": "A chair used to compare the reception of everyday designs.",
+    "created": "2026-12-05",
+    "updated": [
+      {
+        "date": "2026-12-05",
+        "note": "分层立卡；纳入既有材料"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "praktika-cupboard",
+    "graph_label": "Praktika储物柜",
+    "name_en": "Praktika Grocery Cupboard",
+    "type": "work",
+    "sub_type": "furniture",
+    "role": "subject",
+    "description_zh": "国家博物馆所藏的厨房储物柜。",
+    "description_en": "A kitchen storage cupboard held by Nationalmuseum.",
+    "created": "2026-12-05",
+    "updated": [
+      {
+        "date": "2026-12-05",
+        "note": "分层立卡；纳入既有材料"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "beauty-for-all",
+    "graph_label": "《每个人的美丽》",
+    "name_en": "Skönhet för alla",
+    "type": "publication",
+    "sub_type": "essays",
+    "role": "source_document",
+    "description_zh": "艾伦·凯关于美与生活的论集。本卡沿用教材中译。",
+    "description_en": "Ellen Key’s collection of essays on beauty and everyday life.",
+    "created": "2026-12-05",
+    "updated": [
+      {
+        "date": "2026-12-05",
+        "note": "分层立卡；纳入既有材料"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "better-things",
+    "graph_label": "《更美好的日用品》",
+    "name_en": "Better Things for Everyday Life",
+    "type": "publication",
+    "sub_type": "pamphlet",
+    "role": "source_document",
+    "description_zh": "一部讨论日用品与设计改革的出版物。",
+    "description_en": "A publication on everyday objects and design reform.",
+    "created": "2026-12-05",
+    "updated": [
+      {
+        "date": "2026-12-05",
+        "note": "分层立卡；纳入既有材料"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "id": "acceptera",
+    "graph_label": "《接受》宣言",
+    "name_en": "acceptera",
+    "type": "publication",
+    "sub_type": "manifesto",
+    "role": "source_document",
+    "description_zh": "瑞典功能主义与社会设计讨论中的宣言。",
+    "description_en": "A manifesto in Swedish debates on functionalism and social design.",
+    "created": "2026-12-05",
+    "updated": [
+      {
+        "date": "2026-12-05",
+        "note": "分层立卡；纳入既有材料"
+      }
+    ],
+    "status": "active"
+  }
+]

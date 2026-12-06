@@ -1,0 +1,17 @@
+[
+  {
+    "bundle_id": "bundle-praktika-storage",
+    "claim_id": "claim-praktika-tableware-02",
+    "evidence_ids": [
+      "evd-praktika-tableware-002",
+      "evd-praktika-tableware-003"
+    ],
+    "member_roles": {
+      "evd-praktika-tableware-002": "套叠结构",
+      "evd-praktika-tableware-003": "较小存放空间"
+    },
+    "joint_outcome": "supported",
+    "method": "同段合读",
+    "independent_corroboration": false
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "ellen-key",
+    "title": "艾伦·凯（Ellen Key）",
+    "type": "person",
+    "path": "units/persons/ellen-key.md",
+    "evidence_status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "gregor-paulsson",
+    "title": "格雷格尔·波尔森（Gregor Paulsson）",
+    "type": "person",
+    "path": "units/persons/gregor-paulsson.md",
+    "evidence_status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "gunnar-asplund",
+    "title": "阿斯普朗德（Gunnar Asplund）",
+    "type": "person",
+    "path": "units/persons/gunnar-asplund.md",
+    "evidence_status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "carl-malmsten",
+    "title": "卡尔·玛姆斯登（Carl Malmsten）",
+    "type": "person",
+    "path": "units/persons/carl-malmsten.md",
+    "evidence_status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "wilhelm-kage",
+    "title": "威廉·科格（Wilhelm Kåge）",
+    "type": "person",
+    "path": "units/persons/wilhelm-kage.md",
+    "evidence_status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "crafts-society",
+    "title": "瑞典手工艺与设计协会（Swedish Society of Crafts and Design）",
+    "type": "institution",
+    "path": "units/institutions/crafts-society.md",
+    "evidence_status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "gustavsberg",
+    "title": "古斯塔夫斯贝里（Gustavsberg）",
+    "type": "institution",
+    "path": "units/institutions/gustavsberg.md",
+    "evidence_status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "cooperative-union",
+    "title": "瑞典合作联盟（Swedish Cooperative Union）",
+    "type": "institution",
+    "path": "units/institutions/cooperative-union.md",
+    "evidence_status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "home-exhibition-1917",
+    "title": "家庭展览（Home Exhibition of 1917）",
+    "type": "event",
+    "path": "units/events/home-exhibition-1917.md",
+    "evidence_status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "stockholm-exhibition-1930",
+    "title": "斯德哥尔摩展览（Stockholm Exhibition of 1930）",
+    "type": "event",
+    "path": "units/events/stockholm-exhibition-1930.md",
+    "evidence_status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "standard-exhibition-1934",
+    "title": "1934标准展览（Standard Exhibition of 1934）",
+    "type": "event",
+    "path": "units/events/standard-exhibition-1934.md",
+    "evidence_status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "swedish-pavilion-1925",
+    "title": "瑞典馆（Swedish Pavilion at the 1925 Paris Exhibition）",
+    "type": "building",
+    "path": "units/buildings/swedish-pavilion-1925.md",
+    "evidence_status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "liljebla",
+    "title": "蓝色百合 Liljeblå（Liljeblå）",
+    "type": "work",
+    "path": "units/works/liljebla.md",
+    "evidence_status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "senna-chair",
+    "title": "赛纳椅（Senna Chair）",
+    "type": "work",
+    "path": "units/works/senna-chair.md",
+    "evidence_status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "praktika-tableware",
+    "title": "Praktika餐具（Praktika Tableware）",
+    "type": "work",
+    "path": "units/works/praktika-tableware.md",
+    "evidence_status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "eva-chair",
+    "title": "Eva椅（Eva Chair）",
+    "type": "work",
+    "path": "units/works/eva-chair.md",
+    "evidence_status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "praktika-cupboard",
+    "title": "Praktika储物柜（Praktika Grocery Cupboard）",
+    "type": "work",
+    "path": "units/works/praktika-cupboard.md",
+    "evidence_status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "beauty-for-all",
+    "title": "《每个人的美丽》（Skönhet för alla）",
+    "type": "publication",
+    "path": "units/publications/beauty-for-all.md",
+    "evidence_status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "better-things",
+    "title": "《更美好的日用品》（Better Things for Everyday Life）",
+    "type": "publication",
+    "path": "units/publications/better-things.md",
+    "evidence_status": "source_backed",
+    "confidence": "medium"
+  },
+  {
+    "id": "acceptera",
+    "title": "《接受》宣言（acceptera）",
+    "type": "publication",
+    "path": "units/publications/acceptera.md",
+    "evidence_status": "source_backed",
+    "confidence": "medium"
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "S1": {
+    "reference": "维克多·马格林：《世界设计史2》，第26章，江苏凤凰美术出版社，2020年，第314—320页（本地章节PDF）",
+    "type": "教材章节（二手研究）",
+    "local_file": "02-sources/教材核验摘页.pdf",
+    "independence_group": "book_margolin_design_history_2",
+    "printed_to_pdf_page": {
+      "314": 1,
+      "315": 2,
+      "316": 3,
+      "319": 4,
+      "320": 5
+    },
+    "sha256": "aea5e65ee92c64eae84c099cc8f7b7545bc0f3cf1a2a981b4a03765b049dd1e9"
+  },
+  "S2": {
+    "reference": "Nationalmuseum, Designmagasinet, https://www.nationalmuseum.se/en/webtour/designmagasinet",
+    "type": "机构馆藏解说",
+    "url": "https://www.nationalmuseum.se/en/webtour/designmagasinet",
+    "independence_group": "nationalmuseum",
+    "accessed_date": "2026-12-05"
+  },
+  "S3": {
+    "reference": "ArkDes, The Stockholm Exhibition 1930, https://arkdes.se/en/the-collection/themes/collection-exhibition-2024-2025/the-stockholm-exhibition-1930/",
+    "type": "机构展览档案说明",
+    "url": "https://arkdes.se/en/the-collection/themes/collection-exhibition-2024-2025/the-stockholm-exhibition-1930/",
+    "independence_group": "arkdes",
+    "accessed_date": "2026-12-05"
+  },
+  "S4": {
+    "reference": "Nationalmuseum, “Grocerie cupboard Praktika”, collection item NMK 353/2016, https://collection.nationalmuseum.se/en/collection/item/210483/",
+    "type": "单件馆藏目录",
+    "url": "https://collection.nationalmuseum.se/en/collection/item/210483/",
+    "independence_group": "nationalmuseum",
+    "accessed_date": "2026-12-05"
+  },
+  "S5": {
+    "reference": "Museum of Modern Art, Modern Swedish Design: Three Founding Texts, publication description",
+    "type": "馆方出版说明",
+    "url": "https://production-gcp.moma.org/research/international-program/research",
+    "independence_group": "moma",
+    "accessed_date": "2026-12-05"
+  },
+  "S6": {
+    "reference": "瑞典国家图书馆 LIBRIS, Skönhet för alla, 目录记录 1728553",
+    "type": "国家图书馆书目",
+    "url": "https://libris.kb.se/bib/1728553",
+    "independence_group": "libris",
+    "accessed_date": "2026-12-05"
+  }
+}

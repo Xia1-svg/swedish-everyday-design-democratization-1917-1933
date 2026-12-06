@@ -1,0 +1,250 @@
+[
+  {
+    "node": "Eva椅",
+    "decision": "admit",
+    "ku_id": "eva-chair",
+    "role": "subject",
+    "reason": "对象可区别，具有专题相关且能回到出处的实质陈述。"
+  },
+  {
+    "node": "Praktika餐具",
+    "decision": "admit",
+    "ku_id": "praktika-tableware",
+    "role": "subject",
+    "reason": "对象可区别，具有专题相关且能回到出处的实质陈述。"
+  },
+  {
+    "node": "《接受》宣言",
+    "decision": "admit",
+    "ku_id": "acceptera",
+    "role": "source_document",
+    "reason": "对象可区别，具有专题相关且能回到出处的实质陈述。"
+  },
+  {
+    "node": "《更美好的日用品》",
+    "decision": "admit",
+    "ku_id": "better-things",
+    "role": "source_document",
+    "reason": "对象可区别，具有专题相关且能回到出处的实质陈述。"
+  },
+  {
+    "node": "《每个人的美丽》",
+    "decision": "admit",
+    "ku_id": "beauty-for-all",
+    "role": "source_document",
+    "reason": "对象可区别，具有专题相关且能回到出处的实质陈述。"
+  },
+  {
+    "node": "传统主义者",
+    "decision": "pending",
+    "role": "context",
+    "reason": "保留在原关系图中。现有材料还不足以区分具体对象或独立建卡；描述性标签归相应事实或语境。"
+  },
+  {
+    "node": "低成本室内空间",
+    "decision": "reject",
+    "role": "mention_only",
+    "reason": "保留在原关系图中。现有材料还不足以区分具体对象或独立建卡；描述性标签归相应事实或语境。"
+  },
+  {
+    "node": "公众",
+    "decision": "reject",
+    "role": "mention_only",
+    "reason": "保留在原关系图中。现有材料还不足以区分具体对象或独立建卡；描述性标签归相应事实或语境。"
+  },
+  {
+    "node": "功能主义与标准化",
+    "decision": "pending",
+    "role": "context",
+    "reason": "保留在原关系图中。现有材料还不足以区分具体对象或独立建卡；描述性标签归相应事实或语境。"
+  },
+  {
+    "node": "功能主义者",
+    "decision": "pending",
+    "role": "context",
+    "reason": "保留在原关系图中。现有材料还不足以区分具体对象或独立建卡；描述性标签归相应事实或语境。"
+  },
+  {
+    "node": "卡尔·玛姆斯登",
+    "decision": "admit",
+    "ku_id": "carl-malmsten",
+    "role": "actor",
+    "reason": "对象可区别，具有专题相关且能回到出处的实质陈述。"
+  },
+  {
+    "node": "古斯塔夫斯贝里",
+    "decision": "admit",
+    "ku_id": "gustavsberg",
+    "role": "actor",
+    "reason": "对象可区别，具有专题相关且能回到出处的实质陈述。"
+  },
+  {
+    "node": "威廉·科格",
+    "decision": "admit",
+    "ku_id": "wilhelm-kage",
+    "role": "actor",
+    "reason": "对象可区别，具有专题相关且能回到出处的实质陈述。"
+  },
+  {
+    "node": "家具与日用器物",
+    "decision": "reject",
+    "role": "mention_only",
+    "reason": "保留在原关系图中。现有材料还不足以区分具体对象或独立建卡；描述性标签归相应事实或语境。"
+  },
+  {
+    "node": "家居用品",
+    "decision": "reject",
+    "role": "mention_only",
+    "reason": "保留在原关系图中。现有材料还不足以区分具体对象或独立建卡；描述性标签归相应事实或语境。"
+  },
+  {
+    "node": "家庭展览",
+    "decision": "admit",
+    "ku_id": "home-exhibition-1917",
+    "role": "subject",
+    "reason": "对象可区别，具有专题相关且能回到出处的实质陈述。"
+  },
+  {
+    "node": "小公寓样板间",
+    "decision": "pending",
+    "role": "context",
+    "reason": "保留在原关系图中。现有材料还不足以区分具体对象或独立建卡；描述性标签归相应事实或语境。"
+  },
+  {
+    "node": "小空间储物",
+    "decision": "reject",
+    "role": "mention_only",
+    "reason": "保留在原关系图中。现有材料还不足以区分具体对象或独立建卡；描述性标签归相应事实或语境。"
+  },
+  {
+    "node": "展出商品",
+    "decision": "reject",
+    "role": "mention_only",
+    "reason": "保留在原关系图中。现有材料还不足以区分具体对象或独立建卡；描述性标签归相应事实或语境。"
+  },
+  {
+    "node": "工人阶级",
+    "decision": "reject",
+    "role": "mention_only",
+    "reason": "保留在原关系图中。现有材料还不足以区分具体对象或独立建卡；描述性标签归相应事实或语境。"
+  },
+  {
+    "node": "批量生产与大众共享",
+    "decision": "pending",
+    "role": "context",
+    "reason": "保留在原关系图中。现有材料还不足以区分具体对象或独立建卡；描述性标签归相应事实或语境。"
+  },
+  {
+    "node": "斯德哥尔摩展览",
+    "decision": "admit",
+    "ku_id": "stockholm-exhibition-1930",
+    "role": "subject",
+    "reason": "对象可区别，具有专题相关且能回到出处的实质陈述。"
+  },
+  {
+    "node": "新古典主义",
+    "decision": "pending",
+    "role": "context",
+    "reason": "保留在原关系图中。现有材料还不足以区分具体对象或独立建卡；描述性标签归相应事实或语境。"
+  },
+  {
+    "node": "既有家具制造体系",
+    "decision": "reject",
+    "role": "mention_only",
+    "reason": "保留在原关系图中。现有材料还不足以区分具体对象或独立建卡；描述性标签归相应事实或语境。"
+  },
+  {
+    "node": "市场吸引力不及Eva椅",
+    "decision": "reject",
+    "role": "mention_only",
+    "reason": "保留在原关系图中。现有材料还不足以区分具体对象或独立建卡；描述性标签归相应事实或语境。"
+  },
+  {
+    "node": "样板间",
+    "decision": "pending",
+    "role": "context",
+    "reason": "保留在原关系图中。现有材料还不足以区分具体对象或独立建卡；描述性标签归相应事实或语境。"
+  },
+  {
+    "node": "格雷格尔·波尔森",
+    "decision": "admit",
+    "ku_id": "gregor-paulsson",
+    "role": "actor",
+    "reason": "对象可区别，具有专题相关且能回到出处的实质陈述。"
+  },
+  {
+    "node": "瑞典合作联盟",
+    "decision": "admit",
+    "ku_id": "cooperative-union",
+    "role": "actor",
+    "reason": "对象可区别，具有专题相关且能回到出处的实质陈述。"
+  },
+  {
+    "node": "瑞典手工艺与设计协会",
+    "decision": "admit",
+    "ku_id": "crafts-society",
+    "role": "actor",
+    "reason": "对象可区别，具有专题相关且能回到出处的实质陈述。"
+  },
+  {
+    "node": "瑞典馆",
+    "decision": "admit",
+    "ku_id": "swedish-pavilion-1925",
+    "role": "subject",
+    "reason": "对象可区别，具有专题相关且能回到出处的实质陈述。"
+  },
+  {
+    "node": "艾伦·凯",
+    "decision": "admit",
+    "ku_id": "ellen-key",
+    "role": "actor",
+    "reason": "对象可区别，具有专题相关且能回到出处的实质陈述。"
+  },
+  {
+    "node": "蓝色百合 Liljeblå",
+    "decision": "admit",
+    "ku_id": "liljebla",
+    "role": "subject",
+    "reason": "对象可区别，具有专题相关且能回到出处的实质陈述。"
+  },
+  {
+    "node": "赛纳椅",
+    "decision": "admit",
+    "ku_id": "senna-chair",
+    "role": "subject",
+    "reason": "对象可区别，具有专题相关且能回到出处的实质陈述。"
+  },
+  {
+    "node": "进步知识分子",
+    "decision": "reject",
+    "role": "mention_only",
+    "reason": "保留在原关系图中。现有材料还不足以区分具体对象或独立建卡；描述性标签归相应事实或语境。"
+  },
+  {
+    "node": "阿斯普朗德",
+    "decision": "admit",
+    "ku_id": "gunnar-asplund",
+    "role": "actor",
+    "reason": "对象可区别，具有专题相关且能回到出处的实质陈述。"
+  },
+  {
+    "node": "1934标准展览",
+    "decision": "admit",
+    "ku_id": "standard-exhibition-1934",
+    "role": "subject",
+    "reason": "对象可区别，具有专题相关且能回到出处的实质陈述。"
+  },
+  {
+    "node": "反响冷淡",
+    "decision": "reject",
+    "role": "mention_only",
+    "reason": "保留在原关系图中。现有材料还不足以区分具体对象或独立建卡；描述性标签归相应事实或语境。"
+  },
+  {
+    "node": "Praktika储物柜",
+    "decision": "admit",
+    "ku_id": "praktika-cupboard",
+    "role": "subject",
+    "reason": "对象可区别，具有专题相关且能回到出处的实质陈述。"
+  }
+]

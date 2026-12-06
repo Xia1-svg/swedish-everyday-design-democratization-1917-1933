@@ -1,0 +1,121 @@
+[
+  {
+    "id": "design-reform",
+    "level": "domain",
+    "status": "provisional",
+    "title": "瑞典日用设计改革",
+    "members": [
+      "public-life"
+    ],
+    "note": "作为专题导航的范围容器。目前只形成一个分析维度，暂不把总领域标作成熟。"
+  },
+  {
+    "id": "public-life",
+    "level": "dimension",
+    "title": "设计改革进入公共生活的路径",
+    "members": [
+      "ideas-display",
+      "goods-reception"
+    ],
+    "note": "用观念、展览与商品三种证据观察改革。"
+  },
+  {
+    "id": "ideas-display",
+    "level": "theme",
+    "title": "从理念到展示",
+    "members": [
+      "ideas-production",
+      "exhibitions-audience"
+    ],
+    "note": "两组问题共同追踪观念如何在公共场域呈现。"
+  },
+  {
+    "id": "goods-reception",
+    "level": "theme",
+    "title": "从商品到接受",
+    "members": [
+      "target-buyers",
+      "storage-reception"
+    ],
+    "note": "两组问题共同要求区分设计条件与消费者响应。"
+  },
+  {
+    "id": "ideas-production",
+    "level": "topic",
+    "title": "美育如何转向工业化日用生产",
+    "members": [
+      "ellen-key",
+      "beauty-for-all",
+      "gregor-paulsson",
+      "better-things",
+      "crafts-society"
+    ],
+    "edges": [
+      "E01",
+      "E02",
+      "E16",
+      "E17"
+    ],
+    "note": "比较凯的美育议题和波尔森的批量生产主张。文献主张无法单独证明生产结果。"
+  },
+  {
+    "id": "exhibitions-audience",
+    "level": "topic",
+    "title": "1917年与1930年展览各如何展示日用设计",
+    "members": [
+      "home-exhibition-1917",
+      "stockholm-exhibition-1930",
+      "crafts-society",
+      "gunnar-asplund",
+      "acceptera"
+    ],
+    "edges": [
+      "E03",
+      "E05",
+      "E22",
+      "E23",
+      "E24",
+      "E26",
+      "E27"
+    ],
+    "note": "比较家庭布置和大规模展览的展示方式。参观规模不提供购买数据。"
+  },
+  {
+    "id": "target-buyers",
+    "level": "topic",
+    "title": "蓝色百合的目标受众与购买者为何应分开著录",
+    "members": [
+      "liljebla",
+      "wilhelm-kage",
+      "gustavsberg",
+      "home-exhibition-1917"
+    ],
+    "edges": [
+      "E10",
+      "E11",
+      "E13",
+      "E14",
+      "E15"
+    ],
+    "note": "E13记录目标，E14记录教材所述购买者，E15说明展览露出。原因仍须零售和家庭预算史料。"
+  },
+  {
+    "id": "storage-reception",
+    "level": "topic",
+    "title": "Praktika的收纳策略与市场反应能否互证",
+    "members": [
+      "praktika-tableware",
+      "eva-chair",
+      "standard-exhibition-1934",
+      "praktika-cupboard"
+    ],
+    "edges": [
+      "E29",
+      "E30",
+      "E33",
+      "E34",
+      "E35"
+    ],
+    "note": "把产品形态、比较性市场评价和展览反响分开。同名储物柜只能用于对象辨析。"
+  }
+]

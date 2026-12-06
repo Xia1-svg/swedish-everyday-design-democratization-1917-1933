@@ -1,0 +1,111 @@
+{
+  "claims": {
+    "claim-ellen-key-01": "supported",
+    "claim-gregor-paulsson-01": "supported",
+    "claim-gunnar-asplund-01": "supported",
+    "claim-carl-malmsten-01": "supported",
+    "claim-wilhelm-kage-01": "supported",
+    "claim-crafts-society-01": "supported",
+    "claim-gustavsberg-01": "supported",
+    "claim-cooperative-union-01": "supported",
+    "claim-home-exhibition-1917-01": "supported",
+    "claim-stockholm-exhibition-1930-01": "supported",
+    "claim-standard-exhibition-1934-01": "supported",
+    "claim-swedish-pavilion-1925-01": "supported",
+    "claim-liljebla-01": "supported",
+    "claim-senna-chair-01": "supported",
+    "claim-praktika-tableware-01": "supported",
+    "claim-eva-chair-01": "supported",
+    "claim-praktika-cupboard-01": "supported",
+    "claim-beauty-for-all-01": "supported",
+    "claim-better-things-01": "supported",
+    "claim-acceptera-01": "supported",
+    "claim-liljebla-02": "supported",
+    "claim-liljebla-03": "supported",
+    "claim-praktika-tableware-02": "supported",
+    "claim-praktika-tableware-03": "supported",
+    "claim-praktika-tableware-04": "supported"
+  },
+  "cards": {
+    "ellen-key": {
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    "gregor-paulsson": {
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    "gunnar-asplund": {
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    "carl-malmsten": {
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    "wilhelm-kage": {
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    "crafts-society": {
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    "gustavsberg": {
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    "cooperative-union": {
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    "home-exhibition-1917": {
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    "stockholm-exhibition-1930": {
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    "standard-exhibition-1934": {
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    "swedish-pavilion-1925": {
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    "liljebla": {
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    "senna-chair": {
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    "praktika-tableware": {
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    "eva-chair": {
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    "praktika-cupboard": {
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    "beauty-for-all": {
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    "better-things": {
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    },
+    "acceptera": {
+      "evidence_status": "source_backed",
+      "confidence": "medium"
+    }
+  }
+}

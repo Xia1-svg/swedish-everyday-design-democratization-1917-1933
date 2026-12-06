@@ -1,0 +1,11 @@
+{
+  "member_of": {"name": "加入", "domain": ["person"], "range": ["institution"]},
+  "organized": {"name": "组织", "domain": ["person", "institution"], "range": ["event"]},
+  "employed_by": {"name": "任职于", "domain": ["person"], "range": ["institution"]},
+  "designed": {"name": "设计", "domain": ["person"], "range": ["work"]},
+  "manufactured_by": {"name": "制造方", "domain": ["work"], "range": ["institution"]},
+  "exhibited_at": {"name": "展出于", "domain": ["work"], "range": ["event"]},
+  "authored": {"name": "撰写", "domain": ["person"], "range": ["publication"]},
+  "designed_exhibition_structures": {"name": "设计主体展览结构", "domain": ["person"], "range": ["event"]},
+  "acquired": {"name": "收购", "domain": ["institution"], "range": ["institution"]}
+}
