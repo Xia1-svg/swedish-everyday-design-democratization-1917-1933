@@ -1,8 +1,8 @@
 # 《世界设计史》两卷全书知识蒸馏系统
 
-**[在线打开《世界设计史》全书知识蒸馏工作台](https://rawcdn.githack.com/Xia1-svg/swedish-everyday-design-democratization-1917-1933/c2e487dcdce0f877ca7409ff260cb9d1e11e92e5/book-system/index.html)**
+**[在线打开《世界设计史》全书知识蒸馏工作台](https://rawcdn.githack.com/Xia1-svg/swedish-everyday-design-democratization-1917-1933/bcdb1c4ec162ee1bee50ef5f886af0f05b1448cf/book-system/index.html)**
 
-本库按教材两卷 37 章组织。下表可直接逐章阅读 415 张知识卡，每张卡给出关系、分析、章节 PDF 页码和证据短引。下载[全书资料包](book.zip)可取得原章节笔记、卡片、证据台账和原核验程序。[动态图谱](动态知识图谱.html)下载后可在浏览器中打开。
+本库按教材两卷 37 章组织。下表可直接逐章阅读 1081 张知识卡，每张卡给出关系、分析、章节 PDF 页码和证据短引。下载[全书资料包](book.zip)可取得原章节笔记、卡片、证据台账和原核验程序。[动态图谱](动态知识图谱.html)下载后可在浏览器中打开。
 
 ## 运行和复用
 
@@ -59,3 +59,5 @@ python distill.py build
 | II | [第35章　亚洲：中国和暹罗](chapters/35.md) | 10 |
 | II | [第36章　亚洲：日本](chapters/36.md) | 11 |
 | II | [第37章　二战时期](chapters/37.md) | 11 |
+
+全书新增 666 张教材定位卡，每章 18 张。新增卡已通过结构校验，逐条原页人工复核待完成。
