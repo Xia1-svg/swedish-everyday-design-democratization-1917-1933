@@ -1,6 +1,6 @@
-# 《世界设计史》两卷全书知识蒸馏系统
+# 设计史的知识蒸馏
 
-**[在线打开《世界设计史》全书知识蒸馏工作台](https://rawcdn.githack.com/Xia1-svg/swedish-everyday-design-democratization-1917-1933/bcdb1c4ec162ee1bee50ef5f886af0f05b1448cf/book-system/index.html)**
+**[在线打开《世界设计史》全书知识蒸馏工作台](https://rawcdn.githack.com/Xia1-svg/swedish-everyday-design-democratization-1917-1933/1346e6cbd6e8cec94699cb3f415f4cb675cfbe37/book-system/index.html)**
 
 本库按教材两卷 37 章组织。下表可直接逐章阅读 1081 张知识卡，每张卡给出关系、分析、章节 PDF 页码和证据短引。下载[全书资料包](book.zip)可取得原章节笔记、卡片、证据台账和原核验程序。[动态图谱](动态知识图谱.html)下载后可在浏览器中打开。
 
